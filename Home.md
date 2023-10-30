@@ -10,7 +10,8 @@
 ***
 1. Intro 
 2. Main Menu
-3. Backgound Music/Sound
+3. Background Music/Sound
+4. User Faq
 
 
 # Implementations
