@@ -21,7 +21,9 @@ Lastly, create an exit button with closing application functioality.
 ## **Final Approach**
 ***
 
-``   private void Play_Click(object sender, EventArgs e)
+``` 
+
+private void Play_Click(object sender, EventArgs e)
         {
           
 
@@ -34,5 +36,3 @@ Lastly, create an exit button with closing application functioality.
             this.Show();*/
         }
 
-
-``
