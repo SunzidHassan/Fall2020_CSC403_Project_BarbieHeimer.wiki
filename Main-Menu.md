@@ -20,8 +20,16 @@ Lastly, create an exit button with closing application functioality.
 
 ## **Final Approach**
 ***
-``C#
+
+`   private void Play_Click(object sender, EventArgs e)
+        {
+          
+
             soundPlayer.Stop();
             this.Hide();
             FrmLevel1 Play = new FrmLevel1();
             Play.Show();
+          /*  Play.ShowDialog();
+            Play = null;
+            this.Show();*/
+        }`
