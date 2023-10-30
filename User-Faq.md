@@ -1,4 +1,4 @@
 ### **Design Layout**
 ***
 ![User Faq]
-(Project/Fall2020_CSC403_Project/data/FaqUI.PNG)
+(https://github.com/SunzidHassan/Fall2020_CSC403_Project_BarbieHeimer/blob/main/Project/Fall2020_CSC403_Project/data/FaqUI.PNG)
