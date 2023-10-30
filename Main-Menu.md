@@ -25,14 +25,28 @@ Lastly, create an exit button with closing application functioality.
 
 private void Play_Click(object sender, EventArgs e)
         {
-          
-
             soundPlayer.Stop();
             this.Hide();
             FrmLevel1 Play = new FrmLevel1();
             Play.Show();
-          /*  Play.ShowDialog();
-            Play = null;
-            this.Show();*/
+      
+        }
+
+      private void Exit_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void Faq_Click(object sender, EventArgs e)
+        {
+            FrmFAQ faq = new FrmFAQ();
+            faq.Show();
+
+        }
+
+        private void Settings_Click(object sender, EventArgs e)
+        {
+            FrmSettings settings = new FrmSettings();
+            settings.Show();
         }
 
