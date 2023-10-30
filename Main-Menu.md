@@ -10,12 +10,12 @@ The goal is to design and implement a fully functional Main menu form and start 
 
 ## **Pseudocode**
 ***
-Create a button that will trigger to begin the game.
-Add a mouse-click event to the Play button to create an instance of frmLvl (game level).
+1. Create a button that will trigger to begin the game.
+2. Add a mouse-click event to the Play button to create an instance of frmLvl (game level).
 
-Create a settings button to manage all gameplay settings.
-Create a FAQ button for instructions and game queries.
-Lastly, create an exit button with closing application functioality.
+3. Create a settings button to manage all gameplay settings.
+4. Create a FAQ button for instructions and game queries.
+5. Lastly, create an exit button with closing application functioality.
 
 
 ## **Final Approach**
