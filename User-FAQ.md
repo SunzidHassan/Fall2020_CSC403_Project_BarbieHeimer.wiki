@@ -24,8 +24,8 @@ This is constructor which initializes the FrmFAQ form. In the form properties, t
 
 
 This is event handler for first question. When the user clicks on the question, this method toggles the visibility of the corresponding answer. Same method was applied for all the questions and answers. 
-private void Qone_Click(object sender, EventArgs e)
-`{
+`private void Qone_Click(object sender, EventArgs e)
+{
     Aone.Visible = !Aone.Visible;
    
 }`
