@@ -5,13 +5,23 @@
 
 ## **Goal**
 ***
-
+The goal is to design and implement a fully functional Main menu form and start the gameplay.
 
 
 ## **Pseudocode**
 ***
+Create a button that will trigger to begin the game.
+Add a mouse-click event to the Play button to create an instance of frmLvl (game level).
 
+Create a settings button to manage all gameplay settings.
+Create a FAQ button for instructions and game queries.
+Lastly, create an exit button with closing application functioality.
 
 
 ## **Final Approach**
 ***
+``C#
+            soundPlayer.Stop();
+            this.Hide();
+            FrmLevel1 Play = new FrmLevel1();
+            Play.Show();
