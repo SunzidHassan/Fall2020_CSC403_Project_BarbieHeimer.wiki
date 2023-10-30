@@ -17,25 +17,25 @@ The primary goal is to design and implement an user friendly FAQ interface inclu
 ## **Final Approach**
 ***
 This is constructor which initializes the FrmFAQ form. In the form properties, the visibility for answers are set to false initially.
-public FrmFAQ()
+`public FrmFAQ()
 {
     InitializeComponent();
-}
+}`
 
 
 This is event handler for first question. When the user clicks on the question, this method toggles the visibility of the corresponding answer. Same method was applied for all the questions and answers. 
 private void Qone_Click(object sender, EventArgs e)
-{
+`{
     Aone.Visible = !Aone.Visible;
    
-}
+}`
 
 
 This manages the 'Home' button click event. It closes the form when clicked and creates a new instance of 'FrmMainMenu'.
 private void button1_Click(object sender, EventArgs e)
-{
+`{
     this.Close();
     FrmMainMenu mainMenuForm = new FrmMainMenu();
-}
+}`
 
 In addition, the properties including background, font, size etc. was changed to make the 'FrmFAQ' window attractive and coherent.
