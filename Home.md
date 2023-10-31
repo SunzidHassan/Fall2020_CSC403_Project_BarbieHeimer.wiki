@@ -8,10 +8,15 @@
 
 # Features
 ***
-1. Intro 
-2. Main Menu
-3. Background Music/Sound
-4. User Faq
+* Intro 
+* Main Menu
+* Pause menu
+* Background Music/Sound
+* User FAQ
+* Level 1 gameplay
+> Clearing up dead enemies and health bonus.
+> Death form
+> Game finish form
 
 
 # Implementations
