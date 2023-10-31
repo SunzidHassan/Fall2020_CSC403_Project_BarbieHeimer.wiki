@@ -10,11 +10,11 @@
 ***
 * Intro 
 * Main Menu
-* Pause menu
-* Background Music/Sound
+  * Background Music/Sound
 * User FAQ
 * Volume settings
 * Level 1 gameplay
+  * Pause menu
   * Clearing up dead enemies and health bonus.
   * Death form
   * Game finish form
