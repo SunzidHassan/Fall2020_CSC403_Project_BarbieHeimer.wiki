@@ -15,9 +15,9 @@
 * User FAQ
 * Volume settings
 * Level 1 gameplay
- * Clearing up dead enemies and health bonus.
- * Death form
- * Game finish form
+  * Clearing up dead enemies and health bonus.
+  * Death form
+  * Game finish form
 
 
 # Implementations
