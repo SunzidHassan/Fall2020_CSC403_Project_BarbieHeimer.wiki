@@ -2,7 +2,8 @@ The `FrmPauseMenu` form is responsible for displaying the pause menu during game
 
 # Key Components
 
-##  **Buttons (`Contnue`, `Exit`, `Faq`, `button2`, `btnMainMenu`, `NewGame`):**
+##  Buttons 
+(`Contnue`, `Exit`, `Faq`, `button2`, `btnMainMenu`, `NewGame`):
    - `Contnue`: Continue button. When clicked, it closes the pause menu and resumes the gameplay.
    - `Exit`: Exit button. When clicked, it exits the application.
    - `Faq`: FAQ button. When clicked, it opens a new instance of `FrmFAQ` to display frequently asked questions.
@@ -10,10 +11,12 @@ The `FrmPauseMenu` form is responsible for displaying the pause menu during game
    - `btnMainMenu`: Main Menu button. When clicked, it closes the pause menu and opens a new instance of `FrmMainMenu` to return to the main menu.
    - `NewGame`: New Game button. When clicked, it hides the pause menu, stops the sound player, and opens a new instance of `FrmStatsSelection` to start a new game.
 
-## **Sound Player (`soundPlayer`):**
+## Sound Player 
+(`soundPlayer`):
    - An instance of the `SoundPlayer` class is used to play a sound (`barbenheimer.wav`) when the pause menu is loaded.
 
-## **Event Handlers (`Contnue_Click`, `Exit_Click`, `Faq_Click`, `button2_Click`, `btnMainMenu_Click`, `NewGame_Click`):**
+## Event Handlers 
+(`Contnue_Click`, `Exit_Click`, `Faq_Click`, `button2_Click`, `btnMainMenu_Click`, `NewGame_Click`):
    - `Contnue_Click`: Handles the continue functionality. It closes the pause menu and resumes the gameplay.
    - `Exit_Click`: Handles the exit functionality. It exits the application.
    - `Faq_Click`: Handles the FAQ functionality. It opens a new instance of `FrmFAQ` to display frequently asked questions.
