@@ -4,42 +4,51 @@ The `FrmLevel1New` form represents the game's first level. This documentation ou
 
 # Key Components
 
-## **Player (`player`):**
+## Player 
+(`player`)
    - An instance of the `Player` class represents the player character in the game. It includes attributes such as health, strength, and score.
 
-## **Enemies (`enemyRockMonster1`, `enemyScissorMonster1`, `enemyPaperMonster1`, `enemyFinalBoss`):**
+## Enemies 
+(`enemyRockMonster1`, `enemyScissorMonster1`, `enemyPaperMonster1`, `enemyFinalBoss`)
    - Instances of the `Enemy` class represent different enemies in the level. Each enemy has its own characteristics, including health, position, and image.
 
-## **Collectables (`potion`, `medkit`, `skill`):**
+## Collectables 
+(`potion`, `medkit`, `skill`)
    - Instances of the `Enemy` class representing collectable items that the player can interact with. These items include a potion, a medkit, and a skill.
 
-## **Walls (`wall`):**
+## Walls (`wall`):
    - An array of `Character` instances representing walls in the level. These walls restrict the player's movement.
 
-## **Lava (`lava`):**
+## Lava (`lava`):
    - An array of `Character` instances representing lava in the level. Colliding with lava results in a penalty for the player.
 
-## **Bottom Lava (`bottomLava`):**
+## Bottom Lava 
+(`bottomLava`)
    - An array of `Character` instances representing lava at the bottom of the screen. Colliding with bottom lava results in a penalty for the player.
 
-## **Lava Circles (`lavaCircle`):**
+## Lava Circles 
+(`lavaCircle`)
    - An array of `Character` instances representing moving lava circles. Colliding with these circles results in a penalty for the player.
 
-## **Sound Player (`soundPlayer`):**
+## Sound Player 
+(`soundPlayer`)
    - An instance of the `SoundPlayer` class is used to play the background music (`level1`) during the level.
 
-## **Timer (`tmrPlayerMove`, `lavaMoveTimer1`, `lavaMoveTimer2`, `scoreTimer`, `tmrUpdateScoreBars`):**
+## Timer 
+(`tmrPlayerMove`, `lavaMoveTimer1`, `lavaMoveTimer2`, `scoreTimer`, `tmrUpdateScoreBars`):
    - Timers are used to control various aspects of the game, including player movement, lava movement, score updates, and score bar animations.
 
-## Battle Form (`frmBattle`):
+## Battle Form 
+(`frmBattle`)
 - An instance of the `FrmBattle` form is created to handle battles between the player and enemies.
 
-## Score Bars (`lblPlayerHealthFull`, `lblPlayerAttackFull`, `lblPlayerTimeFull`, `lblPlayerScoreFull`):
+## Score Bars 
+(`lblPlayerHealthFull`, `lblPlayerAttackFull`, `lblPlayerTimeFull`, `lblPlayerScoreFull`):
 - Labels representing dynamic score bars that reflect the player's health, attack strength, remaining time, and score.
 
 # Usage
 
-- Developers can customize the level layout, enemy characteristics, and player attributes by modifying the properties and initialization code in the `FrmLevel1New_Load` method.
+- You can customize the level layout, enemy characteristics, and player attributes by modifying the properties and initialization code in the `FrmLevel1New_Load` method.
 
 - The `FrmLevel1New_KeyDown` and `FrmLevel1New_KeyUp` methods handle player movement based on keyboard input.
 
@@ -51,7 +60,7 @@ The `FrmLevel1New` form represents the game's first level. This documentation ou
 
 # Considerations
 
-- Developers should ensure that the level design provides a balanced and engaging experience for players.
+- Ensure that the level design provides a balanced and engaging experience for players.
 
 - Enemy characteristics, such as health and attack strength, should be carefully balanced to provide a fair challenge.
 
